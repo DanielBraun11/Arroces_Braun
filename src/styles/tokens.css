@@ -1,0 +1,13 @@
+@theme {
+  /* Paleta "editorial/gourmet" — ver docs/DECISIONS.md */
+  --color-background: hsl(0 0% 10%);
+  --color-surface: hsl(0 0% 13%);
+  --color-foreground: hsl(30 20% 93%);
+  --color-accent: hsl(38 66% 48%);
+  --color-accent-secondary: hsl(12 72% 32%);
+  --color-muted: hsl(30 10% 60%);
+  --color-destructive: hsl(0 84% 60%);
+
+  --font-serif: 'Cormorant Garamond', ui-serif, Georgia, serif;
+  --font-sans: 'Montserrat', ui-sans-serif, system-ui, sans-serif;
+}
